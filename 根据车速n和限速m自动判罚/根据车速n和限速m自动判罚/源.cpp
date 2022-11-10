@@ -1,7 +1,7 @@
 #pragma warning(disable:4996)
 #include <stdio.h>
 #include <stdlib.h>
-int main()               //超出限速10%处200罚款，超速50%吊销驾照
+int main()               //超出限速10%处200罚款，超速50%吊销驾照。
 {
     int n, m;
     scanf("%d%d", &n, &m);

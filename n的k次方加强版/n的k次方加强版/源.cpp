@@ -14,7 +14,7 @@ double cloth(int n, int k)
 	}
 	else
 	{
-		return n * cloth(n, k-1);
+		return n * cloth(n, k - 1);
 	}
 }
 

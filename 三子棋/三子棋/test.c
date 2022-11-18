@@ -2,18 +2,68 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include"game.h"
-
+//åˆ¤æ–­å¹³å±€
+int ping(char arr[ROW][COL], int row, int col)
+{
+	int i = 0;
+	int j = 0;
+	for (i = 0; i < row; i++)
+	{
+		for (j = 0; j < col; j++)
+		{
+			if (arr[i][j] == ' ')
+			{
+				return 0;
+			}
+		}
+	}
+	return 1;
+}
+//åˆ¤æ–­èƒœè´Ÿ
+char shuying(char arr[ROW][COL], int row, int col)
+{
+	int i = 0;
+	for (i = 0; i < col; i++)
+	{
+		if (arr[i][0] == arr[i][1] && arr[i][1] == arr[i][2] && arr[i][1] != ' ')
+		{
+			return  arr[i][1];
+		}
+	}
+	for (i = 0; i < col; i++)
+	{
+		if (arr[0][i] == arr[1][i] && arr[1][i] == arr[2][i] && arr[1][i] != ' ')
+		{
+			return arr[i][1];
+		}
+	}
+	if (arr[0][0] == arr[1][1] && arr[1][1] == arr[2][2] && arr[1][1] != ' ')
+	{
+		return arr[1][1];
+	}
+	if (arr[0][2] == arr[1][1] && arr[1][1] == arr[2][0] && arr[1][1] != ' ')
+	{
+		return arr[1][1];
+	}
+	if (ping(arr, row, col) == 1)
+	{
+		return 'Q';
+	}
+	return 'C';
+}
+//æ¸¸æˆç•Œé¢
 void jiemian(void)
 {
 	printf("*****************************************\n");
-	printf("***************1.¿ªÊ¼ÓÎÏ·****************\n");
-	printf("***************2.½áÊøÓÎÏ·****************\n");
+	printf("***************1.å¼€å§‹æ¸¸æˆ****************\n");
+	printf("***************2.ç»“æŸæ¸¸æˆ****************\n");
 	printf("*****************************************\n");
-	printf("ÄãµÄÑ¡ÔñÊÇ£º");
+	printf("ä½ çš„é€‰æ‹©æ˜¯ï¼š");
 }
 
 void game(void)
 {
+	char ret = 0;
 	char arr[ROW][COL];
 	chushihua(arr, ROW, COL);
 	qipan(arr, ROW, COL);
@@ -21,30 +71,30 @@ void game(void)
 	{
 		wanjia(arr, ROW, COL);
 		qipan(arr, ROW, COL);
-		shuying(arr, ROW, COL);
-		if (ret != 'c')
+		ret = shuying(arr, ROW, COL);
+		if (ret != 'C')
 		{
 			break;
 		}
 		diannao(arr, ROW, COL);
 		qipan(arr, ROW, COL);
-		shuying(arr, ROW, COL);
-		if (ret != 'c')
+		ret = shuying(arr, ROW, COL);
+		if (ret != 'C')
 		{
 			break;
 		}
 	}
 	if (ret == '#')
 	{
-		printf("µçÄÔÓ®ÁË");
+		printf("ç”µè„‘èµ¢äº†\n");
 	}
 	else if (ret == '*')
 	{
-		printf("Íæ¼ÒÓ®ÁË");
+		printf("çŽ©å®¶èµ¢äº†\n");
 	}
-	else if (ret == 'Q');
+	else if (ret == 'Q')
 	{
-		printf("Æ½¾Ö");
+		printf("å¹³å±€\n");
 	}
 }
 
@@ -56,20 +106,20 @@ void test(void)
 	{
 		jiemian();
 		scanf("%d", &x);
-		if (x==1)
+		if (x == 1)
 		{
 			game();
 		}
-		else if(x==2)
+		else if (x == 2)
 		{
-			printf("ÍË³öÓÎÏ·...\n");
+			printf("é€€å‡ºæ¸¸æˆ...\n");
 			break;
 		}
 		else
 		{
-			printf("ÊäÈë´íÎó,ÇëÖØÐÂÊäÈë\n");
+			printf("è¾“å…¥é”™è¯¯,è¯·é‡æ–°è¾“å…¥\n");
 		}
-	} 
+	}
 }
 
 int main()

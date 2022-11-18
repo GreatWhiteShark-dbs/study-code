@@ -6,15 +6,18 @@
 #define ROW 3
 #define COL 3
 
-//³õÊ¼»¯Êı×é
+//åˆå§‹åŒ–æ•°ç»„
 void chushihua(char arr[ROW][COL], int row, int col);
-//´òÓ¡ÆåÅÌ
+//æ‰“å°æ£‹ç›˜
 void qipan(char arr[ROW][COL], int row, int col);
-//Íæ¼ÒÏÂÆå
+//ç©å®¶ä¸‹æ£‹
 void wanjia(char arr[ROW][COL], int row, int col);
-//µçÄÔÏÂÆå
+//ç”µè„‘ä¸‹æ£‹
 void diannao(char arr[ROW][COL], int row, int col);
-
+//åˆ¤æ–­è¾“èµ¢
+char shuying(char arr[ROW][COL], int row, int col);
+//åˆ¤æ–­å¹³å±€
+int ping(char arr[ROW][COL], int row, int col);
 
 
 

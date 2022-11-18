@@ -3,7 +3,7 @@
 #include <stdlib.h>
 
 #include"game.h"
-//³õÊ¼»¯Êý×é
+//åˆå§‹åŒ–æ•°ç»„
 void chushihua(char arr[ROW][COL], int row, int col)
 {
 	int i = 0;
@@ -16,7 +16,7 @@ void chushihua(char arr[ROW][COL], int row, int col)
 		}
 	}
 }
-//´òÓ¡ÆåÅÌ
+//æ‰“å°æ£‹ç›˜
 void qipan(char arr[ROW][COL], int row, int col)
 {
 	int i = 0;
@@ -47,15 +47,15 @@ void qipan(char arr[ROW][COL], int row, int col)
 		}
 	}
 }
-//Íæ¼ÒÏÂÆå
+//çŽ©å®¶ä¸‹æ£‹
 void wanjia(char arr[ROW][COL], int row, int col)
 {
 	int x = 0;
 	int y = 0;
-	printf("Íæ¼ÒÏÂÆå\n");
+	printf("çŽ©å®¶ä¸‹æ£‹\n");
 	while (1)
 	{
-		printf("ÇëÊäÈë×ø±ê£º");
+		printf("è¯·è¾“å…¥åæ ‡ï¼š");
 		scanf("%d%d", &x, &y);
 		if (x >= 1 && x <= row && y >= 1 && y <= col)
 		{
@@ -67,21 +67,21 @@ void wanjia(char arr[ROW][COL], int row, int col)
 			else
 			{
 				qipan(arr, ROW, COL);
-				printf("¸Ä×ø±êÒÑ±»ÏÂ×Ó£¬ÇëÖØÐÂÑ¡Ôñ×ø±ê\n");
+				printf("æ”¹åæ ‡å·²è¢«ä¸‹å­ï¼Œè¯·é‡æ–°é€‰æ‹©åæ ‡\n");
 			}
 		}
 		else
 		{
 			qipan(arr, ROW, COL);
-			printf("ÊäÈëÓÐÎó£¬ÇëÖØÐÂÊäÈë\n");
+			printf("è¾“å…¥æœ‰è¯¯ï¼Œè¯·é‡æ–°è¾“å…¥\n");
 		}
 	}
 }
-//µçÄÔÏÂÆå
+//ç”µè„‘ä¸‹æ£‹
 void diannao(char arr[ROW][COL], int row, int col)
 {
-	printf("µçÄÔÏÂÆå\n");
-	while(1)
+	printf("ç”µè„‘ä¸‹æ£‹\n");
+	while (1)
 	{
 		int x = rand() % row;
 		int y = rand() % col;

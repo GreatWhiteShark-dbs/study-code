@@ -2,7 +2,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include"game.h"
+<<<<<<< HEAD
 //ÅĞ¶ÏÆ½¾Ö
+=======
+//åˆ¤æ–­å¹³å±€
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 int ping(char arr[ROW][COL], int row, int col)
 {
 	int i = 0;
@@ -11,7 +15,11 @@ int ping(char arr[ROW][COL], int row, int col)
 	{
 		for (j = 0; j < col; j++)
 		{
+<<<<<<< HEAD
 			if(arr[i][j] == ' ')
+=======
+			if (arr[i][j] == ' ')
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 			{
 				return 0;
 			}
@@ -19,7 +27,11 @@ int ping(char arr[ROW][COL], int row, int col)
 	}
 	return 1;
 }
+<<<<<<< HEAD
 //ÅĞ¶ÏÊ¤¸º
+=======
+//åˆ¤æ–­èƒœè´Ÿ
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 char shuying(char arr[ROW][COL], int row, int col)
 {
 	int i = 0;
@@ -32,7 +44,11 @@ char shuying(char arr[ROW][COL], int row, int col)
 	}
 	for (i = 0; i < col; i++)
 	{
+<<<<<<< HEAD
 		if (arr[0][i] == arr[1][i] &&arr[1][i] == arr[2][i] && arr[1][i] != ' ')
+=======
+		if (arr[0][i] == arr[1][i] && arr[1][i] == arr[2][i] && arr[1][i] != ' ')
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 		{
 			return arr[i][1];
 		}
@@ -51,14 +67,18 @@ char shuying(char arr[ROW][COL], int row, int col)
 	}
 	return 'C';
 }
+<<<<<<< HEAD
 //ÓÎÏ·½çÃæ
+=======
+//æ¸¸æˆç•Œé¢
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 void jiemian(void)
 {
 	printf("*****************************************\n");
-	printf("***************1.¿ªÊ¼ÓÎÏ·****************\n");
-	printf("***************2.½áÊøÓÎÏ·****************\n");
+	printf("***************1.å¼€å§‹æ¸¸æˆ****************\n");
+	printf("***************2.ç»“æŸæ¸¸æˆ****************\n");
 	printf("*****************************************\n");
-	printf("ÄãµÄÑ¡ÔñÊÇ£º");
+	printf("ä½ çš„é€‰æ‹©æ˜¯ï¼š");
 }
 
 void game(void)
@@ -71,14 +91,22 @@ void game(void)
 	{
 		wanjia(arr, ROW, COL);
 		qipan(arr, ROW, COL);
+<<<<<<< HEAD
 		ret=shuying(arr, ROW, COL);
+=======
+		ret = shuying(arr, ROW, COL);
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 		if (ret != 'C')
 		{
 			break;
 		}
 		diannao(arr, ROW, COL);
 		qipan(arr, ROW, COL);
+<<<<<<< HEAD
 		ret=shuying(arr, ROW, COL);
+=======
+		ret = shuying(arr, ROW, COL);
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 		if (ret != 'C')
 		{
 			break;
@@ -86,6 +114,7 @@ void game(void)
 	}
 	if (ret == '#')
 	{
+<<<<<<< HEAD
 		printf("µçÄÔÓ®ÁË\n");
 	}
 	else if (ret == '*')
@@ -95,6 +124,17 @@ void game(void)
 	else if (ret == 'Q')
 	{
 		printf("Æ½¾Ö\n");
+=======
+		printf("ç”µè„‘èµ¢äº†\n");
+	}
+	else if (ret == '*')
+	{
+		printf("ç©å®¶èµ¢äº†\n");
+	}
+	else if (ret == 'Q')
+	{
+		printf("å¹³å±€\n");
+>>>>>>> 4c7ed0c1cc0b5f4cf41539fe4f44cb3b5627d6e9
 	}
 }
 
@@ -106,20 +146,20 @@ void test(void)
 	{
 		jiemian();
 		scanf("%d", &x);
-		if (x==1)
+		if (x == 1)
 		{
 			game();
 		}
-		else if(x==2)
+		else if (x == 2)
 		{
-			printf("ÍË³öÓÎÏ·...\n");
+			printf("é€€å‡ºæ¸¸æˆ...\n");
 			break;
 		}
 		else
 		{
-			printf("ÊäÈë´íÎó,ÇëÖØĞÂÊäÈë\n");
+			printf("è¾“å…¥é”™è¯¯,è¯·é‡æ–°è¾“å…¥\n");
 		}
-	} 
+	}
 }
 
 int main()

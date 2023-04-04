@@ -11,7 +11,7 @@ void InsertShor(int* a, int n)       //n为a数组元素个数
 	for (i = 0; i < n; i ++ )        
 	{
 		tmp = a[i];                  //记录每一个插入的数
-		for (end = i-1; end >= -1; end--)         
+		for (end = i-1; end >= 0; end--)         
 		{
 			if (a[end] > tmp)        //插入数对比它之前的每一个数
 			{

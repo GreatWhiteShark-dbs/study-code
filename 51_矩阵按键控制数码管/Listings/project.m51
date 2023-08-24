@@ -1,0 +1,207 @@
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                    04/22/2023  14:12:24  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22.4.0, INVOKED BY:
+C:\USERS\28753\DESKTOP\KEIL5\C51\BIN\BL51.EXE .\Objects\mian.obj TO .\Objects\project PRINT (.\Listings\project.m51) RAM
+>> SIZE (256)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\Objects\mian.obj (MIAN)
+  C:\USERS\28753\DESKTOP\KEIL5\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\USERS\28753\DESKTOP\KEIL5\C51\LIB\C51S.LIB (?C?COPY)
+  C:\USERS\28753\DESKTOP\KEIL5\C51\LIB\C51S.LIB (?C_INIT)
+
+
+LINK MAP OF MODULE:  .\Objects\project (MIAN)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     001EH     UNIT         _DATA_GROUP_
+            DATA    0026H     0002H     UNIT         ?DT?MIAN
+            IDATA   0028H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     00F6H     UNIT         ?C?LIB_CODE
+            CODE    08F6H     008CH     UNIT         ?C_C51STARTUP
+            CODE    0982H     007FH     UNIT         ?PR?MATRIXKEY?MIAN
+            CODE    0A01H     0057H     UNIT         ?PR?_DIGITALTUBE?MIAN
+            CODE    0A58H     001DH     UNIT         ?PR?MAIN?MIAN
+            CODE    0A75H     0015H     UNIT         ?PR?_DELAY?MIAN
+            CODE    0A8AH     0014H     UNIT         ?CO?MIAN
+            CODE    0A9EH     0005H     UNIT         ?C_INITSEG
+
+
+
+OVERLAY MAP OF MODULE:   .\Objects\project (MIAN)
+
+
+SEGMENT                          DATA_GROUP 
+  +--> CALLED SEGMENT          START    LENGTH
+----------------------------------------------
+?C_C51STARTUP                  -----    -----
+  +--> ?PR?MAIN?MIAN
+  +--> ?C_INITSEG
+
+?PR?MAIN?MIAN                  0008H    0002H
+  +--> ?PR?MATRIXKEY?MIAN
+  +--> ?PR?_DIGITALTUBE?MIAN
+
+?PR?MATRIXKEY?MIAN             -----    -----
+  +--> ?PR?_DELAY?MIAN
+
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  04/22/2023  14:12:24  PAGE 2
+
+
+?PR?_DIGITALTUBE?MIAN          000AH    001CH
+  +--> ?CO?MIAN
+  +--> ?PR?_DELAY?MIAN
+
+
+
+SYMBOL TABLE OF MODULE:  .\Objects\project (MIAN)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        MIAN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  C:0982H         PUBLIC        MatrixKey
+  C:0A58H         PUBLIC        main
+  B:00A0H.6       PUBLIC        dula
+  B:00A0H.7       PUBLIC        wela
+  C:0A8AH         SYMBOL        _?ix1000
+  C:0A01H         PUBLIC        _DigitalTube
+  D:0026H         PUBLIC        keynumber
+  C:0A75H         PUBLIC        _Delay
+  -------         PROC          _DELAY
+  D:0006H         SYMBOL        xms
+  -------         DO            
+  D:0005H         SYMBOL        i
+  D:0004H         SYMBOL        j
+  -------         ENDDO         
+  C:0A75H         LINE#         4
+  C:0A75H         LINE#         5
+  C:0A75H         LINE#         9
+  C:0A7FH         LINE#         10
+  C:0A7FH         LINE#         11
+  C:0A81H         LINE#         12
+  C:0A83H         LINE#         14
+  C:0A83H         LINE#         15
+  C:0A85H         LINE#         16
+  C:0A87H         LINE#         17
+  C:0A89H         LINE#         19
+  -------         ENDPROC       _DELAY
+  -------         PROC          _DIGITALTUBE
+  D:000AH         SYMBOL        x
+  D:000CH         SYMBOL        y
+  -------         DO            
+  D:000EH         SYMBOL        we
+  D:0010H         SYMBOL        a
+  D:0024H         SYMBOL        b
+  -------         ENDDO         
+  C:0A01H         LINE#         22
+  C:0A09H         LINE#         23
+  C:0A09H         LINE#         24
+  C:0A0FH         LINE#         25
+  C:0A22H         LINE#         26
+  C:0A28H         LINE#         27
+  C:0A2AH         LINE#         28
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  04/22/2023  14:12:24  PAGE 3
+
+
+  C:0A3CH         LINE#         29
+  C:0A3EH         LINE#         30
+  C:0A40H         LINE#         31
+  C:0A4BH         LINE#         32
+  C:0A4DH         LINE#         33
+  C:0A54H         LINE#         34
+  C:0A57H         LINE#         35
+  -------         ENDPROC       _DIGITALTUBE
+  -------         PROC          MATRIXKEY
+  C:0982H         LINE#         38
+  C:0982H         LINE#         39
+  C:0982H         LINE#         41
+  C:0985H         LINE#         42
+  C:098BH         LINE#         43
+  C:098BH         LINE#         44
+  C:0992H         LINE#         45
+  C:0998H         LINE#         46
+  C:0998H         LINE#         47
+  C:09ABH         LINE#         48
+  C:09ABH         LINE#         50
+  C:09ABH         LINE#         51
+  C:09B1H         LINE#         52
+  C:09B3H         LINE#         53
+  C:09B3H         LINE#         54
+  C:09B9H         LINE#         55
+  C:09BBH         LINE#         56
+  C:09BBH         LINE#         57
+  C:09C1H         LINE#         58
+  C:09C3H         LINE#         59
+  C:09C3H         LINE#         60
+  C:09C8H         LINE#         61
+  C:09C8H         LINE#         62
+  C:09C8H         LINE#         63
+  C:09CBH         LINE#         64
+  C:09DDH         LINE#         65
+  C:09DDH         LINE#         66
+  C:09DDH         LINE#         67
+  C:09DFH         LINE#         68
+  C:09E1H         LINE#         69
+  C:09E1H         LINE#         70
+  C:09E3H         LINE#         71
+  C:09E5H         LINE#         72
+  C:09E5H         LINE#         73
+  C:09F0H         LINE#         74
+  C:09F2H         LINE#         75
+  C:09F2H         LINE#         76
+  C:09F2H         LINE#         77
+  C:09F2H         LINE#         78
+  C:09F2H         LINE#         79
+  C:09F7H         LINE#         80
+  C:09FEH         LINE#         81
+  C:09FEH         LINE#         82
+  C:09FEH         LINE#         83
+  C:0A00H         LINE#         84
+  -------         ENDPROC       MATRIXKEY
+  -------         PROC          MAIN
+  -------         DO            
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  04/22/2023  14:12:24  PAGE 4
+
+
+  D:0008H         SYMBOL        n
+  -------         ENDDO         
+  C:0A58H         LINE#         4
+  C:0A58H         LINE#         5
+  C:0A58H         LINE#         6
+  C:0A5EH         LINE#         7
+  C:0A5EH         LINE#         8
+  C:0A5EH         LINE#         9
+  C:0A69H         LINE#         10
+  C:0A73H         LINE#         11
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        MIAN
+
+  -------         MODULE        ?C?COPY
+  C:08D0H         PUBLIC        ?C?COPY
+  -------         ENDMOD        ?C?COPY
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0120H BYTE (14%) *
+******************************************************************************
+
+Program Size: data=41.0 xdata=0 code=678
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

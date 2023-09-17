@@ -1,22 +1,27 @@
 #include<iostream>
 using namespace std;
 
-void func();
-void func(int x, int y=1);
+void func(int x);
+void func(char x);
+void func(double x);
 
 int main()
 {
-	func();
 	func(1);
-	func(1,2);
+	func('a');
+	func(2.2);
 }
 
-void func()
-{
-	cout << 1;
-}
 
-void func(int x, int y )
+void func(int x)
 {
-	cout << x+y;
+	cout << "int" << endl;
+}
+void func(char x)
+{
+	cout << "char" << endl;
+}
+void func(double x)
+{
+	cout << "double" << endl;
 }

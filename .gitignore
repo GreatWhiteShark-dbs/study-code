@@ -1,0 +1,65 @@
+# Binary and build outputs
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.out
+*.a
+*.lib
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Keil uVision
+*.uvguix*
+*.uvoptx
+*.uvprojx.user
+Listings/
+Objects/
+RTE/
+
+# IAR
+*.ewd
+*.ewp
+*.eww
+*.dep
+settings/
+
+# GCC/Make/CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+Makefile
+*.mk
+
+# STM32CubeMX
+.ioc
+MX_*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env/
+
+# VSCode/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+~$*

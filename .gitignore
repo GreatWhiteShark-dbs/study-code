@@ -1,65 +1,31 @@
-# Binary and build outputs
-*.o
-*.obj
-*.elf
-*.bin
-*.hex
-*.map
-*.lst
-*.out
-*.a
-*.lib
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+#过滤掉不想要文件和文件夹
 *.exe
-*.dll
-*.so
-*.dylib
+*.sln
+*.vcxproj
+*.filters
+*.user
+*.suo
+*.db
+*.ipch
+Debug/
+.vs
+Release/
 
-# Keil uVision
-*.uvguix*
-*.uvoptx
-*.uvprojx.user
-Listings/
-Objects/
-RTE/
-
-# IAR
-*.ewd
-*.ewp
-*.eww
-*.dep
-settings/
-
-# GCC/Make/CMake
-build/
-CMakeFiles/
-CMakeCache.txt
-*.cmake
-Makefile
-*.mk
-
-# STM32CubeMX
-.ioc
-MX_*/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.venv/
-.env/
-
-# VSCode/IDE
-.vscode/
-.idea/
-*.code-workspace
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Logs and temp
-*.log
-*.tmp
-*.temp
-~$*
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
